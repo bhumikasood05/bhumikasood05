@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F1E"/><stop offset=".58" stop-color="#101C32"/><stop offset="1" stop-color="#172B48"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#58D6FF"/><stop offset="1" stop-color="#647BFF"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#3B82F6" stop-opacity=".32"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#91A8C8" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="20" fill="url(#grid)"/>
+<circle cx="960" cy="190" r="290" fill="url(#glow)"/>
+<path d="M0 1H1200" stroke="url(#blue)" stroke-width="3"/>
+<text x="78" y="82" fill="#80DFFF" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" letter-spacing="5">ROBOTICS  /  ARTIFICIAL INTELLIGENCE</text>
+<text x="72" y="190" fill="#F4F7FC" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700" letter-spacing="-3">BHUMIKA SOOD</text>
+<rect x="80" y="220" width="68" height="4" rx="2" fill="url(#blue)"/>
+<text x="80" y="270" fill="#D5DFEF" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing=".6">Learning Python. Exploring intelligent systems.</text>
+<text x="80" y="330" fill="#91A4C0" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">B.TECH  ·  CEC LANDRAN  ·  2024—2028</text>
+<g transform="translate(920 190)" fill="none" stroke="url(#blue)" stroke-width="1.5">
+  <ellipse rx="178" ry="70" transform="rotate(-32)"/>
+  <ellipse rx="178" ry="70" transform="rotate(32)"/>
+  <ellipse rx="178" ry="70" transform="rotate(90)" opacity=".55"/>
+  <circle r="108" stroke="#A7C7FF" stroke-opacity=".32" stroke-dasharray="3 9"/>
+  <circle r="8" fill="#75DFFF" stroke="none"/>
+  <circle cx="145" cy="-74" r="5" fill="#75DFFF" stroke="none"/>
+  <circle cx="-126" cy="88" r="4" fill="#8B9CFF" stroke="none"/>
+  <circle cx="18" cy="178" r="4" fill="#75DFFF" stroke="none"/>
+</g>
+<g stroke="#6CA8FF" stroke-opacity=".48" fill="none"><path d="M760 340H1135"/><path d="M760 350H1010"/></g>
+<text x="1138" y="330" fill="#9BB8DF" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">LEARN  /  EXPLORE  /  BUILD</text>
+</svg>
