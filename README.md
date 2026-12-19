@@ -10,26 +10,11 @@
   <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories"/></a>
 </p>
 
+<br/>
+
+<img src="assets/highlights-strip.svg" width="100%" alt="Education, Internship, and Patent Highlights"/>
+
 </div>
-
----
-
-<table>
-<tr>
-<td width="33%" align="center">
-  <strong>B.Tech Robotics &amp; AI</strong><br/>
-  <sub>Chandigarh Engineering College · 2028</sub>
-</td>
-<td width="34%" align="center">
-  <strong>AI &amp; Python Intern</strong><br/>
-  <sub>DigiMantra · June – July 2026</sub>
-</td>
-<td width="33%" align="center">
-  <strong>Patent Holder</strong><br/>
-  <sub>Smart Digital Walking Stick</sub>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -42,95 +27,55 @@ I build practical, explainable AI applications — focusing on **Generative AI, 
 
 ### Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/bhumikasood05/Medi-Stock-AI"><img src="assets/card-medistock.svg" width="49%" alt="MediStock AI — Supply-Chain Intelligence"/></a>
+  <a href="https://github.com/bhumikasood05/AI-StudyMate"><img src="assets/card-studymate.svg" width="49%" alt="AI-StudyMate — RAG Learning Companion"/></a>
+</p>
 
-**01 · [MediStock AI](https://github.com/bhumikasood05/Medi-Stock-AI)**  
-<sub>Supply-Chain Intelligence · *Simulated Data*</sub>
+<p align="center">
+  <a href="https://github.com/bhumikasood05/SahayakAI"><img src="assets/card-sahayakai.svg" width="49%" alt="SahayakAI — Elderly Healthcare Prototype"/></a>
+  <a href="https://github.com/bhumikasood05/CodeAlpha_ImageGallery"><img src="assets/card-obsidian.svg" width="49%" alt="ObsidianFrame — Accessible Masonry Gallery"/></a>
+</p>
 
-Medicine inventory forecasting, FEFO expiry tracking, redistribution planning, and a grounded AI copilot.  
-**Stack:** `Python` · `FastAPI` · `React` · `PostgreSQL` · `Scikit-learn`  
-[Code ↗](https://github.com/bhumikasood05/Medi-Stock-AI) · [CI Passing ↗](https://github.com/bhumikasood05/Medi-Stock-AI/actions)
-
-</td>
-<td width="50%" valign="top">
-
-**02 · [AI-StudyMate](https://github.com/bhumikasood05/AI-StudyMate)**  
-<sub>RAG Learning Companion · *Offline Demo Ready*</sub>
-
-Upload PDF notes for page-cited answers, simplified explanations, validated quizzes, flashcards, and progress tracking.  
-**Stack:** `Python` · `FastAPI` · `React` · `TypeScript` · `SQLite`  
-[Code ↗](https://github.com/bhumikasood05/AI-StudyMate) · [CI Passing ↗](https://github.com/bhumikasood05/AI-StudyMate/actions)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03 · [SahayakAI](https://github.com/bhumikasood05/SahayakAI)**  
-<sub>Elderly Healthcare Prototype · *Educational Only*</sub>
-
-7-node LangGraph workflow with FAISS retrieval over medical PDFs, JWT-secured history, and plain-language summaries.  
-**Stack:** `Python` · `FastAPI` · `LangGraph` · `FAISS` · `React`  
-[Code ↗](https://github.com/bhumikasood05/SahayakAI) · [Frontend Preview ↗](https://sahayak-ai-ecru.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-**04 · [ObsidianFrame](https://github.com/bhumikasood05/CodeAlpha_ImageGallery)**  
-<sub>Accessible Masonry Gallery · *Vanilla JS*</sub>
-
-Framework-free image gallery with `#tag` search, `localStorage` Saved boards, focus-trapped lightbox, and XSS-safe DOM rendering.  
-**Stack:** `HTML5` · `CSS3` · `JavaScript`  
-[Code ↗](https://github.com/bhumikasood05/CodeAlpha_ImageGallery)
-
-</td>
-</tr>
-</table>
-
-<sub>**Collaborative forks:** [speech-lens](https://github.com/bhumikasood05/speech-lens) *(contrastive speech analytics · `ipshitabhardwaj/speechlens`)* · [Neev](https://github.com/bhumikasood05/Neev) *(financial decision-support prototype · `ipshitabhardwaj/Neev`)*</sub>
+<p align="center">
+  <sub><strong>Collaborative forks:</strong> <a href="https://github.com/bhumikasood05/speech-lens">speech-lens</a> (contrastive speech analytics · <code>ipshitabhardwaj/speechlens</code>) &nbsp;·&nbsp; <a href="https://github.com/bhumikasood05/Neev">Neev</a> (financial decision-support prototype · <code>ipshitabhardwaj/Neev</code>)</sub>
+</p>
 
 ---
 
 ### Experience &amp; Innovation
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**DigiMantra** — *AI &amp; Python Summer Intern*  
-<sub>June 2026 – July 2026</sub>
-
-Hands-on internship focused on AI and Python development.
-
-</td>
-<td width="50%" valign="top">
-
-**Smart Digital Walking Stick** — *Patent Holder*  
-<sub>Assistive Technology · Elderly Support</sub>
-
-Innovation aimed at improving everyday mobility and safety for elderly users. *(Formal patent details omitted until verified.)*
-
-</td>
-</tr>
-</table>
+<img src="assets/exp-innovation.svg" width="100%" alt="DigiMantra Internship and Smart Digital Walking Stick Patent"/>
 
 ---
 
 ### Technical Stack
 
-<p align="center">
+<div align="center">
+
+<p>
   <img src="https://skillicons.dev/icons?i=python,c,cpp,postgres,fastapi,react,git,github&theme=light" alt="Python, C, C++, PostgreSQL, FastAPI, React, Git, and GitHub"/>
 </p>
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python · C · C++ · SQL |
-| **Frameworks &amp; Tools** | FastAPI · React · LangChain · LangGraph · Gradio |
-| **AI / LLMs** | Hugging Face · Sentence Transformers · Gemini · Groq |
-| **Databases &amp; Retrieval** | PostgreSQL · FAISS · ChromaDB · SQLAlchemy |
-| **Workflow** | Git · GitHub |
+<p>
+  <img src="https://img.shields.io/badge/LangChain-E4EFEA?style=flat-square&logoColor=3B6556" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-E4EFEA?style=flat-square&logoColor=3B6556" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-F1E6DA?style=flat-square&logoColor=8D4F37" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/Sentence_Transformers-F1E6DA?style=flat-square&logoColor=8D4F37" alt="Sentence Transformers"/>
+  <img src="https://img.shields.io/badge/Gradio-E5ECF1?style=flat-square&logoColor=3D5266" alt="Gradio"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/FAISS-E5ECF1?style=flat-square&logoColor=3D5266" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/ChromaDB-E5ECF1?style=flat-square&logoColor=3D5266" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="SQLAlchemy"/>
+  <img src="https://img.shields.io/badge/Gemini-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Groq-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="Groq"/>
+  <img src="https://img.shields.io/badge/SQL-E4EFEA?style=flat-square&logoColor=3B6556" alt="SQL"/>
+</p>
+
+<sub>Technologies genuinely used across coursework and projects — always learning deeper.</sub>
+
+</div>
 
 ---
 
@@ -144,7 +89,14 @@ Innovation aimed at improving everyday mobility and safety for elderly users. *(
 
 <div align="center">
 
-<sub>Open to learning opportunities, internships &amp; meaningful collaborations.</sub><br/>
-<a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bhumikasood05?tab=repositories"><strong>All Repositories ↗</strong></a>
+<sub>Open to learning opportunities, internships &amp; meaningful collaborations.</sub>
+
+<br/><br/>
+
+<p>
+  <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C97B5D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Browse_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="Browse Repositories"/></a>
+</p>
 
 </div>

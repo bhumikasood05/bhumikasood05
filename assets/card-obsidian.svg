@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="232" viewBox="0 0 584 232">
+  <rect x="2" y="2" width="580" height="228" rx="18" fill="#FAF5F2" stroke="#E3D6CE" stroke-width="1.5"/>
+  <rect x="28" y="2" width="76" height="4" rx="2" fill="#9A7562"/>
+
+  <!-- Number badge -->
+  <rect x="28" y="24" width="38" height="26" rx="8" fill="#F0E6E0" stroke="#E3D6CE" stroke-width="1"/>
+  <text x="47" y="41" fill="#9A7562" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" text-anchor="middle">04</text>
+
+  <!-- Status chip top-right -->
+  <rect x="474" y="24" width="82" height="26" rx="13" fill="#FFFFFF" stroke="#E3D6CE" stroke-width="1"/>
+  <circle cx="486" cy="37" r="3.5" fill="#9A7562"/>
+  <text x="495" y="41" fill="#4A5560" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="600">FRONTEND</text>
+
+  <!-- Title & Subtitle -->
+  <text x="28" y="84" fill="#232930" font-family="Georgia,'Times New Roman',serif" font-size="27" font-weight="700" letter-spacing="-0.4">ObsidianFrame</text>
+  <text x="28" y="106" fill="#9A7562" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600">Accessible Masonry Gallery · Vanilla JS</text>
+
+  <!-- Clean 2-line description -->
+  <text x="28" y="129" fill="#525B63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5">Framework-free #tag search, Saved boards &amp; keyboard lightbox.</text>
+  <text x="28" y="140" fill="#525B63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5"></text>
+  <!-- Pills -->
+  <rect x="28.0" y="148" width="60.0" height="24" rx="12" fill="#F0E6E0" stroke="#E3D6CE" stroke-width="1"/><text x="58.0" y="164" fill="#6B4D3E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" text-anchor="middle">HTML5</text>
+  <rect x="96.0" y="148" width="52.4" height="24" rx="12" fill="#F0E6E0" stroke="#E3D6CE" stroke-width="1"/><text x="122.2" y="164" fill="#6B4D3E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" text-anchor="middle">CSS3</text>
+  <rect x="156.4" y="148" width="98.0" height="24" rx="12" fill="#F0E6E0" stroke="#E3D6CE" stroke-width="1"/><text x="205.4" y="164" fill="#6B4D3E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" text-anchor="middle">JavaScript</text>
+
+  <!-- Subtle bottom action line -->
+  <line x1="28" y1="188" x2="556" y2="188" stroke="#E3D6CE" stroke-width="1"/>
+  <text x="28" y="210" fill="#6F675E" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5">Responsive 4→1 Grid · XSS-Safe DOM</text>
+  <text x="556" y="210" fill="#9A7562" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" text-anchor="end">View Repository →</text>
+</svg>
