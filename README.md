@@ -40,7 +40,7 @@ I'm **Bhumika Sood**, a Robotics &amp; Artificial Intelligence undergraduate who
 Last-mile medicine inventory intelligence and stockout prevention platform featuring chronological Scikit-learn demand forecasting, FEFO expiry tracking, redistribution &amp; procurement planning, and a grounded AI copilot.
 
 **Stack:** `Python` · `FastAPI` · `React` · `PostgreSQL` · `Scikit-learn`  
-**Status:** Frontend CI green · Docker &amp; API docs included
+**Status:** GitHub Actions CI passing (pytest + lint + build) · Docker &amp; API docs included
 
 [Explore Repository →](https://github.com/bhumikasood05/Medi-Stock-AI)
 
