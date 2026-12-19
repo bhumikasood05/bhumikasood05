@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner-v4.svg" width="100%" alt="Bhumika Sood — Robotics and Artificial Intelligence student"/>
+<img src="assets/profile-banner-v5.svg" width="100%" alt="Bhumika Sood — Robotics and Artificial Intelligence student"/>
 
 <p>
 <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-BB765E?style=flat-square&logo=linkedin&logoColor=white"/></a>
