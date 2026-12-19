@@ -20,7 +20,7 @@ I build practical software projects around **AI, backend development, and intell
 | [**Medi-Stock-AI**](https://github.com/bhumikasood05/Medi-Stock-AI) | AI-focused project exploring medicine inventory and stock-management workflows. |
 | [**Neev**](https://github.com/bhumikasood05/Neev) | Financial decision-support prototype that explains assumptions, risks, and verification questions. |
 | [**Medical AI RAG Chatbot**](https://github.com/bhumikasood05/medical-ai-rag-chatbot) | Document-grounded medical question answering using retrieval-augmented generation. |
-| [**SpeechLens**](https://github.com/bhumikasood05/speechlens) | Collaborative speech-analysis project; explores audio features, explainable feedback, and a FastAPI + web workflow. |
+| [**SpeechLens**](https://github.com/bhumikasood05/speech-lens) | Collaborative speech-analysis project; explores audio features, explainable feedback, and a FastAPI + web workflow. |
 
 ---
 
