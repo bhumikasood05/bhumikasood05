@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="44" viewBox="0 0 224 44">
+  <rect x="1" y="1" width="222" height="42" rx="21" fill="#C97B5D" stroke="#B76A4D" stroke-width="1"/>
+  <rect x="14" y="10" width="24" height="24" rx="6" fill="#FFFFFF" fill-opacity="0.22"/>
+  <text x="26" y="27" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">in</text>
+  <text x="129" y="27" fill="#FFFFFF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" text-anchor="middle">Connect on LinkedIn</text>
+</svg>

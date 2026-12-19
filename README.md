@@ -5,9 +5,9 @@
 <br/>
 
 <p>
-  <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C97B5D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;
-  <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories"/></a>
+  <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="assets/btn-linkedin.svg" height="40" alt="Connect on LinkedIn"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/bhumikasood05?tab=repositories"><img src="assets/btn-repos.svg" height="40" alt="Browse Repositories"/></a>
 </p>
 
 <br/>
@@ -70,10 +70,11 @@ I build practical, explainable AI applications — focusing on **Generative AI, 
 ---
 
 <div align="center">
-  <p><sub>Open to learning opportunities, internships &amp; meaningful collaborations.</sub></p>
+  <img src="assets/footer-card.svg" width="100%" alt="Connect with Bhumika Sood"/>
+  <br/><br/>
   <p>
-    <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C97B5D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    &nbsp;
-    <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Browse_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="Browse Repositories"/></a>
+    <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="assets/btn-linkedin.svg" height="40" alt="Connect on LinkedIn"/></a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/bhumikasood05?tab=repositories"><img src="assets/btn-repos.svg" height="40" alt="Browse Repositories"/></a>
   </p>
 </div>

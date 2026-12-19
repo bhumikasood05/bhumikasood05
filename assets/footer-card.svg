@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="122" viewBox="0 0 1200 122">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#F5EEE3"/>
+    </linearGradient>
+    <linearGradient id="facc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C97B5D"/>
+      <stop offset="50%" stop-color="#6B9989"/>
+      <stop offset="100%" stop-color="#5B7388"/>
+    </linearGradient>
+    <pattern id="fdots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#B9A590" opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="118" rx="18" fill="url(#fbg)" stroke="#E2D7C9" stroke-width="1.5"/>
+  <rect x="440" y="2" width="320" height="4" rx="2" fill="url(#facc)"/>
+
+  <!-- Subtle decorative side dot clusters -->
+  <rect x="24" y="22" width="130" height="78" rx="14" fill="url(#fdots)"/>
+  <rect x="1046" y="22" width="130" height="78" rx="14" fill="url(#fdots)"/>
+
+  <!-- Delicate side sparkles -->
+  <path d="M188 46 L190.5 52.5 L197 55 L190.5 57.5 L188 64 L185.5 57.5 L179 55 L185.5 52.5 Z" fill="#C97B5D" opacity="0.6"/>
+  <path d="M1012 58 L1014.2 63.8 L1020 66 L1014.2 68.2 L1012 74 L1009.8 68.2 L1004 66 L1009.8 63.8 Z" fill="#6B9989" opacity="0.68"/>
+
+  <!-- Centered Serif Closing -->
+  <text x="600" y="34" fill="#9A725E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="600" letter-spacing="2.2" text-anchor="middle">CONNECT WITH ME</text>
+  <text x="600" y="70" fill="#232930" font-family="Georgia,'Times New Roman',serif" font-size="29" font-weight="700" letter-spacing="-0.4" text-anchor="middle">Let&#8217;s build something meaningful.</text>
+  <text x="600" y="97" fill="#635B54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" text-anchor="middle">Open to learning opportunities, internships &amp; collaborations  ·  Punjab, India</text>
+</svg>
