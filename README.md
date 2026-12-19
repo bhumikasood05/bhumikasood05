@@ -1,128 +1,148 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Bhumika Sood — Robotics, Artificial Intelligence and Software Engineering"/>
+<img src="assets/profile-banner.svg" width="100%" alt="Bhumika Sood — Robotics and Artificial Intelligence student"/>
 
-### Turning ideas into working technology.
+<p>
+<a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-BB765E?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/bhumikasood05"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-343A40?style=flat-square&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=bhumikasood05&style=flat-square&color=C58B72&label=PROFILE+VIEWS"/>
+</p>
 
-<a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/bhumikasood05"><img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=bhumikasood05&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
+<sub>B.Tech Robotics & Artificial Intelligence · Chandigarh Engineering College, CGC Landran · 2024–2028</sub>
 
 </div>
 
 ---
 
-## ✦ WHO AM I?
-
-I'm **Bhumika Sood**, a B.Tech student in **Robotics & Artificial Intelligence**.
-
-I like building technology that has a clear purpose — from AI-powered applications and intelligent workflows to full-stack products. I’m especially interested in the space where **AI meets real-world problem solving**.
-
-- 🧠 Exploring Generative AI, RAG, and multi-agent systems
-- ⚡ Building APIs and applications with Python, FastAPI, and React
-- 🛠️ Strengthening C++, DSA, OOP, SQL, and software engineering fundamentals
-- 🔬 Curious about assistive technology and practical innovation
-
-## ✦ FEATURED BUILDS
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center">
 
-<h3>🩺 SahayakAI</h3>
-<strong>AI-assisted elderly-care support</strong>
+**01 · LEARNING**
 
-A prototype exploring multi-agent workflows and retrieval-augmented access to elderly-care information, with patient records and a web application.
-
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-6B4EFF?style=flat-square"/></p>
-
-<a href="https://github.com/bhumikasood05/SahayakAI"><strong>EXPLORE PROJECT ↗</strong></a>
+Python · C++ · DSA
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" align="center">
 
-<h3>📦 MediStock AI</h3>
-<strong>Intelligence for medicine supply chains</strong>
+**02 · EXPLORING**
 
-A simulated-data decision-support app for stockout forecasting, expiry monitoring, FEFO-aware redistribution, and procurement planning.
-
-<p><img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/></p>
-
-<a href="https://github.com/bhumikasood05/Medi-Stock-AI"><strong>EXPLORE PROJECT ↗</strong></a>
+AI/ML · GenAI · RAG
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" align="center">
 
-<h3>🎙️ SpeechLens</h3>
-<strong>Contrastive speech analytics</strong>
+**03 · BUILDING**
 
-Compares reference and participant recordings through audio features, temporal alignment, and timestamp-grounded feedback.
-
-<p><img src="https://img.shields.io/badge/Audio_AI-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/></p>
-
-<a href="https://github.com/bhumikasood05/speech-lens"><strong>EXPLORE PROJECT ↗</strong></a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🌱 NEEV</h3>
-<strong>Financial decision-support prototype</strong>
-
-Turns financial offers into plain-language briefs, highlights missing information, and explains assumptions and risks using deterministic decision logic.
-
-<p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/></p>
-
-<a href="https://github.com/bhumikasood05/Neev"><strong>EXPLORE PROJECT ↗</strong></a>
+Purpose-driven projects
 
 </td>
 </tr>
 </table>
 
-## ✦ MY TOOLKIT
+## A little about me
 
-<div align="center">
+I'm **Bhumika**, a Robotics & Artificial Intelligence undergraduate who enjoys exploring how technology can solve practical problems.
 
-**LANGUAGES**
-<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,postgres&theme=dark" alt="Python, C++, C, PostgreSQL"/>
+I'm still growing my foundations as an engineer. I like learning by building, understanding how things work, and improving projects one step at a time.
 
-**FRAMEWORKS & TOOLS**
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,react,ts,vite,html,css,git,github&theme=dark" alt="FastAPI, React, TypeScript, Vite, HTML, CSS, Git and GitHub"/>
+- Currently strengthening **Python, C++, DSA, OOP, and SQL**
+- Exploring **Artificial Intelligence, machine learning, RAG, and multi-agent workflows**
+- Interested in **assistive technology, intelligent applications, and applied problem-solving**
+- I value clear explanations, useful products, and code I can understand and improve.
 
-**AI / DATA**
-<br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-6B4EFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B3CC4?style=for-the-badge"/>
+## Selected builds
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## ✦ IDEAS BEYOND CODE
+### 01 · SahayakAI
+**Elderly-care support prototype**
 
-**Smart Digital Walking Stick** — exploring an assistive-technology concept for elderly assistance.
+Exploring how AI agents and retrieval-augmented information can support elderly-care workflows.
 
-I’m interested in building software and intelligent systems that are useful, understandable, and thoughtfully engineered.
+**Python · FastAPI · LangGraph · RAG**
 
-## ✦ WHAT I'M WORKING TOWARDS
+[View repository ↗](https://github.com/bhumikasood05/SahayakAI)
 
-- Stronger problem-solving with C++, DSA, and SQL
-- Better full-stack architecture and backend development
-- Reliable RAG pipelines and agent workflows
-- Testing, security, clean code, and clear documentation
+</td>
+<td width="50%" valign="top">
+
+### 02 · MediStock AI
+**Medicine supply-chain decision support**
+
+A simulated-data project exploring stockout forecasting, expiry monitoring, FEFO redistribution, and procurement planning.
+
+**Python · Scikit-learn · PostgreSQL**
+
+[View repository ↗](https://github.com/bhumikasood05/Medi-Stock-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · SpeechLens
+**Contrastive speech analytics**
+
+Explores comparison of reference and participant recordings using audio features, temporal alignment, and timestamp-grounded feedback.
+
+**Audio processing · FastAPI · TypeScript**
+
+[View repository ↗](https://github.com/bhumikasood05/speech-lens)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · NEEV
+**Financial decision-support prototype**
+
+A project concept that turns financial offers into plain-language briefs and highlights missing information, assumptions, and risks.
+
+**React · TypeScript · Vite**
+
+[View repository ↗](https://github.com/bhumikasood05/Neev)
+
+</td>
+</tr>
+</table>
+
+## Technologies I'm learning and exploring
+
+These are tools I've used in projects, practised, or am currently learning — not a claim of expertise in every one.
+
+<p align="center">
+<strong>Programming</strong><br/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,postgres&theme=light" alt="Python, C++, C and PostgreSQL"/>
+</p>
+<p align="center">
+<strong>Development tools explored in projects</strong><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,react,ts,vite,html,css,git,github&theme=light" alt="FastAPI, React, TypeScript, Vite, HTML, CSS, Git and GitHub"/>
+</p>
+<p align="center">
+<strong>AI and data exploration</strong><br/>
+<img src="https://img.shields.io/badge/LangChain-EEE7DF?style=flat-square&logo=chainlink&logoColor=4A403A"/>
+<img src="https://img.shields.io/badge/LangGraph-E9E3F7?style=flat-square&logoColor=4A356B"/>
+<img src="https://img.shields.io/badge/FAISS-E2EBF7?style=flat-square&logoColor=24517A"/>
+<img src="https://img.shields.io/badge/Hugging_Face-F7E9B8?style=flat-square&logo=huggingface&logoColor=4A403A"/>
+<img src="https://img.shields.io/badge/ChromaDB-E9E3F7?style=flat-square&logoColor=4A356B"/>
+</p>
+
+## Beyond the screen
+
+**Smart Digital Walking Stick** — exploring an assistive-technology concept focused on elderly assistance.
+
+I'm interested in the intersection of robotics, AI, and everyday human needs — especially ideas that can become practical, accessible solutions.
 
 ---
 
 <div align="center">
 
-### HAVE AN IDEA? LET'S BUILD IT.
+### Learn thoughtfully. Build consistently. Improve continuously.
 
-<a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/SAY_HELLO-Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/">Let's connect on LinkedIn ↗</a>
 
-<sub>Curious mind. Practical projects. Continuous improvement.</sub>
+<sub>Made with curiosity, patience, and a lot of learning.</sub>
 
 </div>
