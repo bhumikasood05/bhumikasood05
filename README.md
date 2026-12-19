@@ -1,106 +1,70 @@
-# Hi, I'm Bhumika Sood 👋
+# Hey, I'm Bhumika Sood 👋
 
-### Robotics & AI Engineering Student | AI & Python Enthusiast | Learning C++ & DSA
+### Robotics & Artificial Intelligence Engineering Student | AI/ML Developer in Progress
 
-I'm a **B.Tech student in Robotics and Artificial Intelligence**, interested in building practical solutions using **Artificial Intelligence, Python, and software development**.
+I build practical software projects around **AI, backend development, and intelligent applications**. I'm currently strengthening my foundations in **C++, OOP, DSA, Python, and SQL** while exploring applied Generative AI and RAG systems.
 
-Currently, I'm strengthening my programming fundamentals and making **C++ my primary programming language**, while learning **Object-Oriented Programming, Data Structures & Algorithms**, and improving my problem-solving skills.
-
----
-
-## 👩‍💻 About Me
-
-* 🎓 B.Tech in **Robotics & Artificial Intelligence**
-* 🤖 Interested in **Artificial Intelligence & Machine Learning**
-* 🐍 Working with **Python** for AI and development
-* 💻 Currently focusing on **C++**
-* 🧠 Learning **OOP, DSA & Problem Solving**
-* 🔎 Exploring **RAG, LLMs and AI applications**
-* 🚀 Interested in building real-world technology solutions
-* 📚 Always learning and improving my technical skills
+- 🎓 B.Tech — Robotics & Artificial Intelligence
+- 🤖 Interested in AI/ML, Generative AI, and applied research
+- 🧩 Building projects with Python, FastAPI, React, and retrieval-based AI
+- 🌱 Currently improving C++, DSA, problem-solving, and software engineering practices
+- 🤝 Open to learning, collaboration, and meaningful project contributions
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-### Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-
-### AI & Machine Learning
-
-![AI](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge)
-
-### Development & Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+| Project | What it explores |
+|---|---|
+| [**SahayakAI**](https://github.com/bhumikasood05/SahayakAI) | Multi-agent, RAG-based elderly healthcare support platform with a FastAPI backend, React interface, and medical-source citations. |
+| [**Medi-Stock-AI**](https://github.com/bhumikasood05/Medi-Stock-AI) | AI-focused project exploring medicine inventory and stock-management workflows. |
+| [**Neev**](https://github.com/bhumikasood05/Neev) | Financial decision-support prototype that explains assumptions, risks, and verification questions. |
+| [**Medical AI RAG Chatbot**](https://github.com/bhumikasood05/medical-ai-rag-chatbot) | Document-grounded medical question answering using retrieval-augmented generation. |
+| [**SpeechLens**](https://github.com/bhumikasood05/speechlens) | Collaborative speech-analysis project; explores audio features, explainable feedback, and a FastAPI + web workflow. |
 
 ---
 
-## 🚀 My Learning Journey
+## Technical Skills
 
-I'm currently focused on building a strong foundation in programming and gradually moving toward advanced problem-solving and AI development.
+**Languages**
 
-```text
-Programming Fundamentals
-        ↓
-       C++
-        ↓
-       OOP
-        ↓
-       DSA
-        ↓
- Problem Solving
-        ↓
-AI + Software Projects
-```
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-My goal is to become a strong developer who can **understand problems, write efficient solutions, and build useful AI-powered applications.**
+**AI / Backend / Frontend**
 
----
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-6B4EFF?style=flat-square)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
 
-## 📌 What I'm Working Towards
+**Data & AI Tools**
 
-* Strengthening my **C++ fundamentals**
-* Improving **DSA and problem-solving skills**
-* Building practical **AI projects**
-* Exploring **Generative AI and RAG systems**
-* Improving my **Git & GitHub workflow**
-* Participating in **hackathons and technical competitions**
-* Building a strong portfolio through consistent projects
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+*I'm actively learning and applying these tools; project-specific implementations are documented in their repositories.*
 
 ---
 
-## 📂 Projects
+## Current Focus
 
-I'm currently building and improving my project portfolio.
-
-**More projects coming soon... 🚀**
-
----
-
-## 📈 GitHub Goals
-
-I believe in learning by building.
-
-My GitHub is where I'll document my journey — from learning the basics to building complete projects and solving increasingly complex problems.
-
-> **Learn → Build → Break → Fix → Improve → Repeat.**
+- Strengthening C++ fundamentals, OOP, DSA, and problem solving
+- Building reliable APIs and full-stack applications
+- Learning to design, evaluate, and explain RAG and agentic workflows
+- Writing clearer documentation and tests for every project
 
 ---
 
-## 🤝 Let's Connect
+## Connect
 
-I'm always open to connecting with fellow developers, students, builders, and AI enthusiasts.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bhumika-sood-33a31035b/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/bhumikasood05)
 
-**Thanks for visiting my profile! ⭐**
+> Learn deliberately. Build consistently. Make every project explainable.
