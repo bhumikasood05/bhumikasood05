@@ -51,52 +51,29 @@ I build practical, explainable AI applications — focusing on **Generative AI, 
 
 ### Technical Stack
 
-<div align="center">
-
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,postgres,fastapi,react,git,github&theme=light" alt="Python, C, C++, PostgreSQL, FastAPI, React, Git, and GitHub"/>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-E4EFEA?style=flat-square&logoColor=3B6556" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-E4EFEA?style=flat-square&logoColor=3B6556" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-F1E6DA?style=flat-square&logoColor=8D4F37" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Sentence_Transformers-F1E6DA?style=flat-square&logoColor=8D4F37" alt="Sentence Transformers"/>
-  <img src="https://img.shields.io/badge/Gradio-E5ECF1?style=flat-square&logoColor=3D5266" alt="Gradio"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/FAISS-E5ECF1?style=flat-square&logoColor=3D5266" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/ChromaDB-E5ECF1?style=flat-square&logoColor=3D5266" alt="ChromaDB"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="SQLAlchemy"/>
-  <img src="https://img.shields.io/badge/Gemini-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Groq-F0E6E0?style=flat-square&logoColor=6B4D3E" alt="Groq"/>
-  <img src="https://img.shields.io/badge/SQL-E4EFEA?style=flat-square&logoColor=3B6556" alt="SQL"/>
-</p>
+<img src="assets/tech-stack-card.svg" width="100%" alt="Technical Stack — Languages, Frameworks, AI/LLMs, and Data & Workflow"/>
 
-<sub>Technologies genuinely used across coursework and projects — always learning deeper.</sub>
-
-</div>
+<p align="center">
+  <sub>Technologies genuinely used across coursework and projects — always learning deeper.</sub>
+</p>
 
 ---
 
 ### Currently Focusing On
 
-- Strengthening **Python, C++, Data Structures &amp; Algorithms, and SQL**
-- Building reliable, grounded **RAG &amp; multi-agent AI** workflows
-- Writing cleaner, well-tested, well-documented software
+<img src="assets/focus-strip.svg" width="100%" alt="Currently Focusing On — Core Engineering, RAG & AI Agents, and Clean Software"/>
 
 ---
 
 <div align="center">
-
-<sub>Open to learning opportunities, internships &amp; meaningful collaborations.</sub>
-
-<br/><br/>
-
-<p>
-  <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C97B5D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;
-  <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Browse_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="Browse Repositories"/></a>
-</p>
-
+  <p><sub>Open to learning opportunities, internships &amp; meaningful collaborations.</sub></p>
+  <p>
+    <a href="https://www.linkedin.com/in/bhumika-sood-33a31035b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-C97B5D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    &nbsp;
+    <a href="https://github.com/bhumikasood05?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Browse_Repositories-4A5B6B?style=flat-square&logo=github&logoColor=white" alt="Browse Repositories"/></a>
+  </p>
 </div>
