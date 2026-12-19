@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner-v5.svg" width="100%" alt="Bhumika Sood — Robotics and Artificial Intelligence"/>
+<img src="assets/profile-banner-v6.svg" width="100%" alt="Bhumika Sood — Robotics and Artificial Intelligence"/>
 
 <br/>
 
